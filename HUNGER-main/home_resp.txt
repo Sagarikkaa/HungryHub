@@ -1,0 +1,162 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1"/>
+<title>Error 500 org.apache.jasper.JasperException: An exception occurred processing [/home.jsp] at line [134]
+
+131: 				
+132: 				&lt;% 
+133: 				FoodDao food = new FoodDao();
+134: 				List&lt;FoodList&gt; rs = food.displayFood();;
+135: 
+136: 				for (FoodList f:rs){
+137: 				%&gt;
+
+
+Stacktrace:</title>
+</head>
+<body><h2>HTTP ERROR 500 org.apache.jasper.JasperException: An exception occurred processing [/home.jsp] at line [134]
+
+131: 				
+132: 				&lt;% 
+133: 				FoodDao food = new FoodDao();
+134: 				List&lt;FoodList&gt; rs = food.displayFood();;
+135: 
+136: 				for (FoodList f:rs){
+137: 				%&gt;
+
+
+Stacktrace:</h2>
+<table>
+<tr><th>URI:</th><td>/home.jsp</td></tr>
+<tr><th>STATUS:</th><td>500</td></tr>
+<tr><th>MESSAGE:</th><td>org.apache.jasper.JasperException: An exception occurred processing [/home.jsp] at line [134]
+
+131: 				
+132: 				&lt;% 
+133: 				FoodDao food = new FoodDao();
+134: 				List&lt;FoodList&gt; rs = food.displayFood();;
+135: 
+136: 				for (FoodList f:rs){
+137: 				%&gt;
+
+
+Stacktrace:</td></tr>
+<tr><th>SERVLET:</th><td>jsp</td></tr>
+<tr><th>CAUSED BY:</th><td>org.apache.jasper.JasperException: An exception occurred processing [/home.jsp] at line [134]
+
+131: 				
+132: 				&lt;% 
+133: 				FoodDao food = new FoodDao();
+134: 				List&lt;FoodList&gt; rs = food.displayFood();;
+135: 
+136: 				for (FoodList f:rs){
+137: 				%&gt;
+
+
+Stacktrace:</td></tr>
+<tr><th>CAUSED BY:</th><td>jakarta.servlet.ServletException: org.h2.jdbc.JdbcSQLSyntaxErrorException: Table &quot;FOOD&quot; not found; SQL statement:
+SELECT * FROM food [42102-224]</td></tr>
+<tr><th>CAUSED BY:</th><td>org.h2.jdbc.JdbcSQLSyntaxErrorException: Table &quot;FOOD&quot; not found; SQL statement:
+SELECT * FROM food [42102-224]</td></tr>
+</table>
+<h3>Caused by:</h3><pre>org.apache.jasper.JasperException: An exception occurred processing [/home.jsp] at line [134]
+
+131: 				
+132: 				&lt;% 
+133: 				FoodDao food = new FoodDao();
+134: 				List&lt;FoodList&gt; rs = food.displayFood();;
+135: 
+136: 				for (FoodList f:rs){
+137: 				%&gt;
+
+
+Stacktrace:
+	at org.apache.jasper.servlet.JspServletWrapper.handleJspException(JspServletWrapper.java:610)
+	at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:489)
+	at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+	at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+	at org.eclipse.jetty.jsp.JettyJspServlet.service(JettyJspServlet.java:101)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:587)
+	at org.eclipse.jetty.servlet.ServletHolder$NotAsync.service(ServletHolder.java:1410)
+	at org.eclipse.jetty.servlet.ServletHolder.handle(ServletHolder.java:764)
+	at org.eclipse.jetty.servlet.ServletHandler$ChainEnd.doFilter(ServletHandler.java:1665)
+	at org.eclipse.jetty.websocket.servlet.WebSocketUpgradeFilter.doFilter(WebSocketUpgradeFilter.java:170)
+	at org.eclipse.jetty.servlet.FilterHolder.doFilter(FilterHolder.java:202)
+	at org.eclipse.jetty.servlet.ServletHandler$Chain.doFilter(ServletHandler.java:1635)
+	at org.eclipse.jetty.servlet.ServletHandler.doHandle(ServletHandler.java:527)
+	at org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:131)
+	at org.eclipse.jetty.security.SecurityHandler.handle(SecurityHandler.java:598)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:122)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:223)
+	at org.eclipse.jetty.server.session.SessionHandler.doHandle(SessionHandler.java:1580)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:221)
+	at org.eclipse.jetty.server.handler.ContextHandler.doHandle(ContextHandler.java:1381)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:176)
+	at org.eclipse.jetty.servlet.ServletHandler.doScope(ServletHandler.java:484)
+	at org.eclipse.jetty.server.session.SessionHandler.doScope(SessionHandler.java:1553)
+	at org.eclipse.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:174)
+	at org.eclipse.jetty.server.handler.ContextHandler.doScope(ContextHandler.java:1303)
+	at org.eclipse.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:129)
+	at org.eclipse.jetty.server.handler.ContextHandlerCollection.handle(ContextHandlerCollection.java:149)
+	at org.eclipse.jetty.server.handler.HandlerList.handle(HandlerList.java:51)
+	at org.eclipse.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:122)
+	at org.eclipse.jetty.server.Server.handle(Server.java:563)
+	at org.eclipse.jetty.server.HttpChannel$RequestDispatchable.dispatch(HttpChannel.java:1598)
+	at org.eclipse.jetty.server.HttpChannel.dispatch(HttpChannel.java:753)
+	at org.eclipse.jetty.server.HttpChannel.handle(HttpChannel.java:501)
+	at org.eclipse.jetty.server.HttpConnection.onFillable(HttpConnection.java:287)
+	at org.eclipse.jetty.io.AbstractConnection$ReadCallback.succeeded(AbstractConnection.java:314)
+	at org.eclipse.jetty.io.FillInterest.fillable(FillInterest.java:100)
+	at org.eclipse.jetty.io.SelectableChannelEndPoint$1.run(SelectableChannelEndPoint.java:53)
+	at org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.runTask(AdaptiveExecutionStrategy.java:421)
+	at org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.consumeTask(AdaptiveExecutionStrategy.java:390)
+	at org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.tryProduce(AdaptiveExecutionStrategy.java:277)
+	at org.eclipse.jetty.util.thread.strategy.AdaptiveExecutionStrategy.produce(AdaptiveExecutionStrategy.java:193)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool.runJob(QueuedThreadPool.java:969)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.doRunJob(QueuedThreadPool.java:1194)
+	at org.eclipse.jetty.util.thread.QueuedThreadPool$Runner.run(QueuedThreadPool.java:1149)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+Caused by: jakarta.servlet.ServletException: org.h2.jdbc.JdbcSQLSyntaxErrorException: Table &quot;FOOD&quot; not found; SQL statement:
+SELECT * FROM food [42102-224]
+	at org.apache.jasper.runtime.PageContextImpl.handlePageException(PageContextImpl.java:667)
+	at org.apache.jsp.home_jsp._jspService(home_jsp.java:361)
+	at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:587)
+	at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:466)
+	... 43 more
+Caused by: org.h2.jdbc.JdbcSQLSyntaxErrorException: Table &quot;FOOD&quot; not found; SQL statement:
+SELECT * FROM food [42102-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:514)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.command.Parser.getTableOrViewNotFoundDbException(Parser.java:8064)
+	at org.h2.command.Parser.getTableOrViewNotFoundDbException(Parser.java:8035)
+	at org.h2.command.Parser.readTableOrView(Parser.java:8024)
+	at org.h2.command.Parser.readTablePrimary(Parser.java:1788)
+	at org.h2.command.Parser.readTableReference(Parser.java:2268)
+	at org.h2.command.Parser.parseSelectFromPart(Parser.java:2718)
+	at org.h2.command.Parser.parseSelect(Parser.java:2824)
+	at org.h2.command.Parser.parseQueryPrimary(Parser.java:2708)
+	at org.h2.command.Parser.parseQueryTerm(Parser.java:2564)
+	at org.h2.command.Parser.parseQueryExpressionBody(Parser.java:2543)
+	at org.h2.command.Parser.parseQueryExpressionBodyAndEndOfQuery(Parser.java:2536)
+	at org.h2.command.Parser.parseQueryExpression(Parser.java:2529)
+	at org.h2.command.Parser.parseQuery(Parser.java:2498)
+	at org.h2.command.Parser.parsePrepared(Parser.java:627)
+	at org.h2.command.Parser.parse(Parser.java:592)
+	at org.h2.command.Parser.parse(Parser.java:564)
+	at org.h2.command.Parser.prepareCommand(Parser.java:483)
+	at org.h2.engine.SessionLocal.prepareLocal(SessionLocal.java:639)
+	at org.h2.engine.SessionLocal.prepareCommand(SessionLocal.java:559)
+	at org.h2.jdbc.JdbcConnection.prepareCommand(JdbcConnection.java:1166)
+	at org.h2.jdbc.JdbcPreparedStatement.&lt;init&gt;(JdbcPreparedStatement.java:93)
+	at org.h2.jdbc.JdbcConnection.prepareStatement(JdbcConnection.java:316)
+	at com.company.dao.FoodDao.displayFood(FoodDao.java:17)
+	at org.apache.jsp.home_jsp._jspService(home_jsp.java:266)
+	... 46 more
+</pre>
+<hr/><a href="https://eclipse.org/jetty">Powered by Jetty:// 11.0.20</a><hr/>
+
+</body>
+</html>
